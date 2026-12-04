@@ -15,10 +15,12 @@
     "vite": "^8.4.1"
   },
   "dependencies": {
+    "@emailjs/browser": "^5.0.3",
     "@fontsource/modak": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "typed.js": "^3.0.0"
   }
 }
