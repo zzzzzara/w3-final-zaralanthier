@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@fontsource/modak";
+
+@plugin "daisyui";
+@plugin "daisyui"{
+  themes: valentine --default, synthwave --prefersdark;
+}
+
+
+body {
+  font-family: 'Modak', serif;
+  font-weight: 400;
+  font-style: normal;
+}
