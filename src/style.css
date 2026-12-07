@@ -12,3 +12,9 @@ body {
   font-weight: 400;
   font-style: normal;
 }
+
+#hero-image {
+  width: 400px;
+  height: auto;
+  transform-origin: center center;
+}

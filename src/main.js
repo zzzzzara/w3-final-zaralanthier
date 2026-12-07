@@ -27,3 +27,5 @@ var typed = new Typed('h1', {
   strings: ["un jeu de magasinage", "Trouverez-vous tout À temps?"],
   typeSpeed: 30
 });
+
+
