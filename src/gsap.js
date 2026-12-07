@@ -1,28 +1,26 @@
-import gsap from "gsap"
-
-export function gsapAnimations() {
-
-
 
 import gsap from "gsap";
 
 export function gsapAnimations() {
+  const image = document.querySelector("#hero-image");
+
+  if (!image) {
+    console.error("Image #hero-image introuvable");
+    return;
+  }
+
   gsap.fromTo(
-    "#hero-image",
+    image,
     {
       scale: 3,
-      opacity: 0,
+      opacity: 0
     },
     {
       scale: 1,
       opacity: 1,
       duration: 2,
-      ease: "power3.out",
-      delay: 0.3,
+      ease: "power3.out"
     }
   );
-}
-
-
 }
 
