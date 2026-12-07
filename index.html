@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/src/assets/images/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Accueil</title>
   </head>
@@ -36,12 +36,12 @@
               tabindex="-1"
               class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-            <li><a href="./index.html" class="bouton">Accueil</a></li>
-            <li><a href="./jeu.html" class="bouton">Jeux</a></li>
-            <li><a href="./contact.html" class="bouton">Contact</a></li>
+              <li><a href="./index.html" class="bouton">Accueil</a></li>
+              <li><a href="./jeu.html" class="bouton">Jeux</a></li>
+              <li><a href="./contact.html" class="bouton">Contact</a></li>
             </ul>
           </div>
-          <a class="btn btn-ghost text-xl">daisyUI</a>
+          <a class="btn btn-ghost text-xl">À Temps!</a>
         </div>
         <div class="navbar-center hidden lg:flex">
           <ul class="menu menu-horizontal px-1">
@@ -97,7 +97,125 @@
       </div>
     </header>
 
-    <main></main>
+    <main>
+      <main class="grow">
+        <main class="grow">
+          <!-- ========== SECTION 1 : HERO ========== -->
+          <section class="bg-[#FFE9F2] pb-20 pt-6">
+            <div class="mx-auto max-w-6xl px-8">
+              <div class="mb-12 text-3xl">À Temps</div>
+
+              <div class="flex flex-wrap items-center gap-12">
+                <div class="grow basis-96">
+                  <span
+                    class="mb-5 inline-block rounded-full border-4 border-[#5A1E4A] bg-[#FF5C9E] px-5 py-1 text-lg"
+                    >Jeu de magasinage chronométré</span
+                  >
+                  <h1
+                    class="mb-5 text-5xl leading-[1.02] sm:text-7xl"
+                  >
+                    Chaque seconde compte!
+                  </h1>
+                  <p class="mb-8 max-w-lg text-2xl">
+                    Trois situations, une ville à explorer et un chrono qui ne
+                    pardonne pas. Saurez-vous dénicher les bons articles à
+                    temps?
+                  </p>
+                  <div class="flex flex-wrap gap-4">
+                    <!-- À REMPLACER : le lien de ta page itch.io -->
+                    <a
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-block min-h-12 rounded-full border-4 border-[#5A1E4A] bg-[#FF8DBA] px-8 py-3 text-xl text-[#5A1E4A] hover:bg-[#FFC94D] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-[#5A1E4A]"
+                      >Jouer maintenant</a
+                    >
+                    <a
+                      href="#lancement"
+                      class="inline-block min-h-12 rounded-full border-4 border-[#5A1E4A] bg-[#FFF6E3] px-8 py-3 text-xl text-[#5A1E4A] hover:bg-[#FFC94D] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-[#5A1E4A]"
+                      >Voir le lancement</a
+                    >
+                  </div>
+                </div>
+
+                <div
+                  class="flex rounded-3xl border-4 border-[#5A1E4A] bg-[#FF5C9E] p-4"
+                >
+                  <img src="./src/assets/images/logo.png" class="max-w-md">
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ========== SECTION 2 : LANCEMENT ========== -->
+          <section id="lancement" class="py-24">
+            <div class="mx-auto max-w-6xl px-8">
+              <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">
+                Lancement
+              </h2>
+              <p class="mb-10 max-w-3xl">
+                <!-- À AJOUTER : phrase d'introduction (facultative) -->
+              </p>
+
+              <!-- Date de sortie + Plateformes -->
+              <div
+                class="grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6"
+              >
+                <article
+                  class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+                >
+                  <span
+                    class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
+                    >Date de sortie</span
+                  >
+                  <p class="text-4xl leading-tight">
+                    2026/12/10
+                  </p>
+                </article>
+
+                <article
+                  class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+                >
+                  <span
+                    class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
+                    >Plateformes</span
+                  >
+                  <div>
+                    
+                    <span
+                      class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
+                    >Itch io</span>
+
+                    <span
+                      class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
+                    >Unity</span>
+
+                  </div>
+                </article>
+              </div>
+
+              <!-- Widget itch.io -->
+              <article
+                class="mt-6 rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+              >
+                <span
+                  class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
+                  >Sur itch.io</span
+                >
+                <!-- À REMPLACER : 1234567 par le numéro de ton jeu, et le lien dans l'iframe -->
+                <iframe
+                  title="Page itch.io du jeu À Temps"
+                  src="https://itch.io/embed/1234567?border_width=4&bg_color=FFF6E3&fg_color=5A1E4A&link_color=5A1E4A&border_color=5A1E4A"
+                  class="block h-44 w-full max-w-xl border-0"
+                >
+                  <a href="#">À Temps sur itch.io</a>
+                </iframe>
+              </article>
+            </div>
+          </section>
+        </main>
+      </main>
+    </main>
 
     <footer>
       <footer
