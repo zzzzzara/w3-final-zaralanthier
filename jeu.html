@@ -97,42 +97,67 @@
     </header>
 
     <main>
-      <section class="bg-[#FFE9F2] pb-20 pt-6">
-        <div class="mx-auto max-w-6xl px-8">
-          <div class="mb-12 text-3xl">À Temps</div>
-
-          <div class="flex flex-wrap items-center gap-12">
-            <div class="grow basis-96">
-              <span
-                class="mb-5 inline-block rounded-full border-4 border-[#5A1E4A] bg-[#FF5C9E] px-5 py-1 text-lg"
-                >Jeu de magasinage chronométré</span
-              >
-              <h1 class="mb-5 text-5xl sm:text-7xl">Chaque seconde compte!</h1>
-              <p class="mb-8 max-w-lg text-2xl">
-                Trois situations, une ville à explorer et un chrono qui ne
-                pardonne pas. Saurez-vous dénicher les bons articles à temps?
-              </p>
-              <div class="flex flex-wrap gap-4">
-                <a
-                  href="#"
-                  class="inline-block min-h-12 rounded-full border-4 border-[#5A1E4A] bg-[#FF8DBA] px-8 py-3 text-xl text-[#5A1E4A] hover:bg-[#FFC94D] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-[#5A1E4A]"
-                  >Jouer maintenant</a
-                >
-                <a
-                  href="#parcours"
-                  class="inline-block min-h-12 rounded-full border-4 border-[#5A1E4A] bg-[#FFF6E3] px-8 py-3 text-xl text-[#5A1E4A] hover:bg-[#FFC94D] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-[#5A1E4A]"
-                  >Découvrir le parcours</a
-                >
-              </div>
-            </div>
-
-            <div
-              class="flex rounded-3xl border-4 border-[#5A1E4A] bg-[#FF5C9E] p-4"
+      <section class="w-full bg-[#FF8DBA]">
+        <section class="mx-auto max-w-5xl px-6 py-16">
+          <div id="gallery" class="gallery-grid">
+            <a
+              href="./src/assets/images/boulangerie.png"
+              data-pswp-width="1920"
+              data-pswp-height="1080"
+              class="gallery-item"
             >
-              <!-- Image ici, par exemple : <img src="..." alt="..." class="block h-auto w-full"> -->
-            </div>
+              <img
+                src="./src/assets/images/boulangerie.png"
+                alt="Boulangerie"
+              />
+            </a>
+
+            <a
+              href="./src/assets/images/couvert.png"
+              data-pswp-width="1200"
+              data-pswp-height="800"
+              class="gallery-item"
+            >
+              <img src="./src/assets/images/couvert.png" alt="Couvert" />
+            </a>
+
+            <a
+              href="./src/assets/images/chandail.png"
+              data-pswp-width="1200"
+              data-pswp-height="800"
+              class="gallery-item"
+            >
+              <img src="./src/assets/images/chandail.png" alt="Photo 3" />
+            </a>
+
+            <a
+              href="./src/assets/images/depot.png"
+              data-pswp-width="1200"
+              data-pswp-height="800"
+              class="gallery-item"
+            >
+              <img src="./src/assets/images/depot.png" alt="Photo 4" />
+            </a>
+
+            <a
+              href="./src/assets/images/cuisine.png"
+              data-pswp-width="1200"
+              data-pswp-height="800"
+              class="gallery-item"
+            >
+              <img src="./src/assets/images/cuisine.png" alt="Photo 5" />
+            </a>
+
+            <a
+              href="./src/assets/images/ville.png"
+              data-pswp-width="1200"
+              data-pswp-height="800"
+              class="gallery-item"
+            >
+              <img src="./src/assets/images/ville.png" alt="Photo 6" />
+            </a>
           </div>
-        </div>
+        </section>
       </section>
 
       <section id="concept" class="py-24">
@@ -148,9 +173,11 @@
           </p>
 
           <div
-            class="grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6"
+            class="cartes-grid grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6"
           >
-            <article class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
+            <article
+              class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+            >
               <span
                 class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
                 >Niveau 1</span
@@ -162,7 +189,9 @@
                 Chandail, pantalon et accessoires: composez la tenue parfaite.
               </p>
             </article>
-            <article class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
+            <article
+              class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+            >
               <span
                 class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
                 >Niveau 2</span
@@ -174,7 +203,9 @@
                 Deux achats à trouver, un seul chrono: la fête n’attend pas.
               </p>
             </article>
-            <article class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
+            <article
+              class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
+            >
               <span
                 class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
                 >Niveau 3</span
@@ -195,85 +226,97 @@
         </div>
       </section>
 
-      <section id="parcours" class="bg-[#FFE9F2] py-24">
-        <div class="mx-auto max-w-6xl px-8">
+      <section id="parcours" class="bg-[#FFE9F2]">
+        <div
+          class="parcours-pin mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-8 py-12"
+        >
           <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">
             Le parcours du joueur
           </h2>
-          <p class="mb-10 max-w-3xl">
+
+          <p class="mb-8 max-w-3xl">
             Tout part de la ville. De là, rendez-vous dans les magasins de
             chaque niveau.
           </p>
 
+          <!-- LA VILLE -->
           <div
-            class="rounded-3xl bg-[#5A1E4A] px-8 py-6 text-center text-[#FFF6E3]"
+            class="rounded-3xl bg-[#5A1E4A] px-8 py-5 text-center text-[#FFF6E3]"
           >
             <strong class="block text-4xl">La ville</strong>
-            <span class="text-lg"
-              >Déplacez-vous librement et choisissez vos magasins</span
-            >
+            <span class="text-lg">
+              Déplacez-vous librement et choisissez vos magasins
+            </span>
           </div>
-          <div class="mx-auto h-9 w-1.5 bg-[#5A1E4A]"></div>
 
-          <div
-            class="grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6"
-          >
-            <div class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
-              <h3 class="mb-2 text-2xl leading-tight">Niveau 1 · Tenue</h3>
-              <div>
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Pantalon</span
-                >
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Chandail</span
-                >
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Accessoires</span
-                >
-              </div>
-            </div>
-            <div class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
-              <h3 class="mb-2 text-2xl leading-tight">Niveau 2 · Fête</h3>
-              <div>
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Boulangerie</span
-                >
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Cadeau</span
-                >
-              </div>
-            </div>
-            <div class="rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
-              <h3 class="mb-2 text-2xl leading-tight">
-                Niveau 3 · Déménagement
-              </h3>
-              <div>
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Meuble</span
-                >
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Déco</span
-                >
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Cuisine</span
-                >
-                <span
-                  class="m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium"
-                  >Couvert</span
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+          <div class="mx-auto h-8 w-1.5 bg-[#5A1E4A]"></div>
+
+          
+<!-- LES 3 NIVEAUX -->
+<div class="parcours-cartes grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6">
+
+  <!-- NIVEAU 1 -->
+  <div class="niveau-1 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
+    <h3 class="mb-3 text-2xl leading-tight">Niveau 1 · Tenue</h3>
+    <div>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Pantalon</span>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Chandail</span>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Accessoires</span>
+    </div>
+  </div>
+
+  <!-- NIVEAU 2 -->
+  <div class="niveau-2 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
+    <h3 class="mb-3 text-2xl leading-tight">Niveau 2 · Fête</h3>
+    <div>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Boulangerie</span>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Cadeau</span>
+    </div>
+  </div>
+
+  <!-- NIVEAU 3 -->
+  <div class="niveau-3 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
+    <h3 class="mb-3 text-2xl leading-tight">Niveau 3 · Déménagement</h3>
+    <div>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Meuble</span>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Déco</span>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Cuisine</span>
+      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Couvert</span>
+    </div>
+  </div>
+
+</div> <!-- FERMETURE DE LA GRILLE -->
+
+<!-- BARRE DE PROGRESSION SVG -->
+<div class="mt-10 w-full">
+  <svg
+    class="w-full"
+    viewBox="0 0 900 16"
+    preserveAspectRatio="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect
+      x="0"
+      y="0"
+      width="900"
+      height="16"
+      rx="8"
+      fill="#D9B8CE"
+    />
+
+    <rect
+      id="barre-remplissage"
+      x="0"
+      y="0"
+      width="0"
+      height="16"
+      rx="8"
+      fill="#5A1E4A"
+    />
+  </svg>
+</div>
+</section>
+
 
       <section id="controles" class="bg-[#5A1E4A] pb-10 pt-24 text-[#FFF6E3]">
         <div class="mx-auto max-w-6xl px-8">
