@@ -20,6 +20,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
+    "lucide-static": "^1.90.0",
     "photoswipe": "^5.4.4",
     "tailwindcss": "^4.3.5",
     "typed.js": "^3.0.0"

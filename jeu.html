@@ -1,385 +1,298 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/src/assets/images/logo.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jeu</title>
-    <html lang="fr"></html>
-  </head>
-  <body>
-    <script type="module" src="/src/main.js"></script>
 
-    <header>
-      <div class="navbar bg-base-100 shadow-sm">
-        <div class="navbar-start">
-          <div class="dropdown">
-            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-              <svg
-                aria-label="Menu"
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-5 w-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M4 6h16M4 12h8m-8 6h16"
-                />
-              </svg>
-            </div>
-            <ul
-              tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-            >
-              <li><a href="./index.html" class="bouton">Accueil</a></li>
-              <li><a href="./jeu.html" class="bouton">Jeux</a></li>
-              <li><a href="./contact.html" class="bouton">Contact</a></li>
-            </ul>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/src/assets/images/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeu</title>
+  <html lang="fr">
+
+  </html>
+</head>
+
+<body>
+  <script type="module" src="/src/main.js"></script>
+
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
           </div>
-          <a class="btn btn-ghost text-xl">À Temps!</a>
-        </div>
-        <div class="navbar-center hidden lg:flex">
-          <ul class="menu menu-horizontal px-1">
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="./index.html" class="bouton">Accueil</a></li>
-            <li><a href="./jeu.html" class="bouton">Jeux</a></li>
+            <li><a href="./jeu.html" class="bouton border-b-4 border-[#5A1E4A] font-bold">Jeux</a></li>
             <li><a href="./contact.html" class="bouton">Contact</a></li>
           </ul>
         </div>
-        <div class="navbar-end">
-          <label class="flex cursor-pointer gap-2">
-            <span>Clair</span>
-            <input
-               id="theme"
-              type="checkbox"
-              value="synthwave"
-              class="toggle theme-controller"
-            />
-            <span>Sombre</span>
-          </label>
-
-          <label class="swap cursor-pointer">
-            <input
-              id="bouton-musique"
-              type="checkbox"
-              aria-label="Activer ou couper la musique"
-            />
-
-            <svg
-              class="swap-on size-12 fill-current"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z"
-              />
-            </svg>
-
-            <svg
-              class="swap-off size-12 fill-current"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z"
-              />
-            </svg>
-          </label>
-
-        </div>
+        <a class="btn btn-ghost text-xl">À Temps!</a>
       </div>
-    </header>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="./index.html" class="bouton">Accueil</a></li>
+          <li><a href="./jeu.html" class="bouton border-1 border-b-4 border-[#5A1E4A] font-bold">Jeux</a></li>
+          <li><a href="./contact.html" class="bouton">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <label class="flex cursor-pointer gap-2">
+          <span>Clair</span>
+          <input id="theme" type="checkbox" value="synthwave" class="toggle theme-controller" />
+          <span>Sombre</span>
+        </label>
 
-    <main>
-      <section class="w-full bg-[#FF8DBA]">
-        <section class="mx-auto max-w-5xl px-6 py-16">
-          <div id="gallery" class="gallery-grid">
-            <a
-              href="./src/assets/images/boulangerie.png"
-              data-pswp-width="1920"
-              data-pswp-height="1080"
-              class="gallery-item"
-            >
-              <img
-                src="./src/assets/images/boulangerie.png"
-                alt="Boulangerie"
-              />
-            </a>
+        <label class="swap cursor-pointer">
+          <input id="bouton-musique" type="checkbox" aria-label="Activer ou couper la musique" />
 
-            <a
-              href="./src/assets/images/couvert.png"
-              data-pswp-width="1200"
-              data-pswp-height="800"
-              class="gallery-item"
-            >
-              <img src="./src/assets/images/couvert.png" alt="Couvert" />
-            </a>
+          <svg class="swap-on size-12 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+          </svg>
 
-            <a
-              href="./src/assets/images/chandail.png"
-              data-pswp-width="1200"
-              data-pswp-height="800"
-              class="gallery-item"
-            >
-              <img src="./src/assets/images/chandail.png" alt="Photo 3" />
-            </a>
+          <svg class="swap-off size-12 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+          </svg>
+        </label>
 
-            <a
-              href="./src/assets/images/depot.png"
-              data-pswp-width="1200"
-              data-pswp-height="800"
-              class="gallery-item"
-            >
-              <img src="./src/assets/images/depot.png" alt="Photo 4" />
-            </a>
+      </div>
+    </div>
+  </header>
 
-            <a
-              href="./src/assets/images/cuisine.png"
-              data-pswp-width="1200"
-              data-pswp-height="800"
-              class="gallery-item"
-            >
-              <img src="./src/assets/images/cuisine.png" alt="Photo 5" />
-            </a>
+  <main>
+    <section class="w-full bg-[#FF8DBA]">
+      <section class="mx-auto max-w-5xl px-6 py-16">
+        <div id="gallery" class="gallery-grid">
+          <a href="./src/assets/images/boulangerie.png" data-pswp-width="1920" data-pswp-height="1080"
+            class="gallery-item">
+            <img src="./src/assets/images/boulangerie.png" alt="Boulangerie" loading="lazy" />
+          </a>
 
-            <a
-              href="./src/assets/images/ville.png"
-              data-pswp-width="1200"
-              data-pswp-height="800"
-              class="gallery-item"
-            >
-              <img src="./src/assets/images/ville.png" alt="Photo 6" />
-            </a>
-          </div>
-        </section>
-      </section>
+          <a href="./src/assets/images/couvert.png" data-pswp-width="1200" data-pswp-height="800" class="gallery-item">
+            <img src="./src/assets/images/couvert.png" alt="Couvert" loading="lazy" />
+          </a>
 
-      <section id="concept" class="py-24">
-        <div class="mx-auto max-w-6xl px-8">
-          <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">
-            Le concept et l’univers du jeu
-          </h2>
-          <p class="mb-10 max-w-3xl">
-            À travers différents univers, vous devez magasiner les bons articles
-            pour répondre à trois situations. Dans la ville, plusieurs magasins
-            s’offrent à vous: vous vous déplacez librement et allez où vous
-            voulez.
-          </p>
+          <a href="./src/assets/images/chandail.png" data-pswp-width="1200" data-pswp-height="800" class="gallery-item">
+            <img src="./src/assets/images/chandail.png" alt="Photo 3" loading="lazy" />
+          </a>
 
-          <div
-            class="cartes-grid grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6"
-          >
-            <article
-              class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
-            >
-              <span
-                class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
-                >Niveau 1</span
-              >
-              <h3 class="mb-2 text-2xl leading-tight">
-                Une tenue pour une activité
-              </h3>
-              <p class="text-lg">
-                Chandail, pantalon et accessoires: composez la tenue parfaite.
-              </p>
-            </article>
-            <article
-              class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
-            >
-              <span
-                class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
-                >Niveau 2</span
-              >
-              <h3 class="mb-2 text-2xl leading-tight">
-                Cadeau et pâtisserie pour une fête
-              </h3>
-              <p class="text-lg">
-                Deux achats à trouver, un seul chrono: la fête n’attend pas.
-              </p>
-            </article>
-            <article
-              class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7"
-            >
-              <span
-                class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg"
-                >Niveau 3</span
-              >
-              <h3 class="mb-2 text-2xl leading-tight">Un déménagement</h3>
-              <p class="text-lg">
-                Meuble, déco, cuisine, couvert: choisissez bien, le budget est
-                limité.
-              </p>
-            </article>
-          </div>
+          <a href="./src/assets/images/depot.png" data-pswp-width="1200" data-pswp-height="800" class="gallery-item">
+            <img src="./src/assets/images/depot.png" alt="Photo 4" loading="lazy" />
+          </a>
 
-          <p
-            class="mt-10 rounded-3xl border-4 border-[#5A1E4A] bg-[#FF8DBA] px-8 py-7 text-center text-2xl leading-tight sm:text-3xl"
-          >
-            Serez-vous capable de dénicher les meilleures offres?
-          </p>
+          <a href="./src/assets/images/cuisine.png" data-pswp-width="1200" data-pswp-height="800" class="gallery-item">
+            <img src="./src/assets/images/cuisine.png" alt="Photo 5" loading="lazy" />
+          </a>
+
+          <a href="./src/assets/images/ville.png" data-pswp-width="1200" data-pswp-height="800" class="gallery-item">
+            <img src="./src/assets/images/ville.png" alt="Photo 6" loading="lazy" />
+          </a>
         </div>
       </section>
+    </section>
 
-      <section id="parcours" class="bg-[#FFE9F2]">
-        <div
-          class="parcours-pin mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-8 py-12"
-        >
-          <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">
-            Le parcours du joueur
-          </h2>
+    <section id="concept" class="py-24">
+      <div class="mx-auto max-w-6xl px-8">
+        <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">
+          Le concept et l’univers du jeu
+        </h2>
+        <p class="mb-10 max-w-3xl">
+          À travers différents univers, vous devez magasiner les bons articles
+          pour répondre à trois situations. Dans la ville, plusieurs magasins
+          s’offrent à vous: vous vous déplacez librement et allez où vous
+          voulez.
+        </p>
 
-          <p class="mb-8 max-w-3xl">
-            Tout part de la ville. De là, rendez-vous dans les magasins de
-            chaque niveau.
-          </p>
-
-          <!-- LA VILLE -->
-          <div
-            class="rounded-3xl bg-[#5A1E4A] px-8 py-5 text-center text-[#FFF6E3]"
-          >
-            <strong class="block text-4xl">La ville</strong>
-            <span class="text-lg">
-              Déplacez-vous librement et choisissez vos magasins
+        <div class="cartes-grid grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6">
+          <article class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
+            <span class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg">
+              Niveau 1
             </span>
-          </div>
-
-          <div class="mx-auto h-8 w-1.5 bg-[#5A1E4A]"></div>
-
-          
-<!-- LES 3 NIVEAUX -->
-<div class="parcours-cartes grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6">
-
-  <!-- NIVEAU 1 -->
-  <div class="niveau-1 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
-    <h3 class="mb-3 text-2xl leading-tight">Niveau 1 · Tenue</h3>
-    <div>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Pantalon</span>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Chandail</span>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Accessoires</span>
-    </div>
-  </div>
-
-  <!-- NIVEAU 2 -->
-  <div class="niveau-2 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
-    <h3 class="mb-3 text-2xl leading-tight">Niveau 2 · Fête</h3>
-    <div>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Boulangerie</span>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Cadeau</span>
-    </div>
-  </div>
-
-  <!-- NIVEAU 3 -->
-  <div class="niveau-3 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
-    <h3 class="mb-3 text-2xl leading-tight">Niveau 3 · Déménagement</h3>
-    <div>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Meuble</span>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Déco</span>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Cuisine</span>
-      <span class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Couvert</span>
-    </div>
-  </div>
-
-</div> <!-- FERMETURE DE LA GRILLE -->
-
-<!-- BARRE DE PROGRESSION SVG -->
-<div class="mt-10 w-full">
-  <svg
-    class="w-full"
-    viewBox="0 0 900 16"
-    preserveAspectRatio="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-   <!--fond de la barre de progression-->
-    <rect
-      x="0"
-      y="0"
-      width="900"
-      height="16"
-      rx="8"
-      fill="#D9B8CE"
-    />
- <!--partie colorée de la barre (remplissage)-->
-    <rect
-      id="barre-remplissage"
-      x="0"
-      y="0"
-      width="0"
-      height="16"
-      rx="8"
-      fill="#5A1E4A"
-    />
-  </svg>
-</div>
-</section>
-
-
-      <section id="controles" class="bg-[#5A1E4A] pb-10 pt-24 text-[#FFF6E3]">
-        <div class="mx-auto max-w-6xl px-8">
-          <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">Les contrôles</h2>
-          <p class="mb-12 max-w-3xl">
-            Pas besoin d’un long tutoriel: deux gestes suffisent.
-          </p>
-
-          <div class="flex flex-wrap items-end gap-10 sm:gap-20">
-            <div>
-              <div
-                class="grid grid-cols-[repeat(3,5rem)] justify-center gap-2.5"
-              >
-                <div></div>
-                <div
-                  class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]"
-                >
-                  W
-                </div>
-                <div></div>
-                <div
-                  class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]"
-                >
-                  A
-                </div>
-                <div
-                  class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]"
-                >
-                  S
-                </div>
-                <div
-                  class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]"
-                >
-                  D
-                </div>
-              </div>
-              <p class="mt-5 text-center text-2xl">Se déplacer</p>
-            </div>
-            <div class="w-full sm:w-auto">
-              <div
-                class="flex h-20 w-full items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-3xl text-[#5A1E4A] sm:w-80"
-              >
-                Espace
-              </div>
-              <p class="mt-5 text-center text-2xl">Sauter</p>
-            </div>
-          </div>
-
-          <p class="mt-20 border-t-2 border-[#FFE9F2] pt-6 text-lg">
-            À Temps — chaque seconde compte.
-          </p>
+            <span class="text-xl">
+              <span class="icon-sparkles"></span>
+            </span>
+            <h3 class="mb-2 text-2xl leading-tight">
+              Une tenue pour une activité
+            </h3>
+            <p class="text-lg">
+              Chandail, pantalon et accessoires: composez la tenue parfaite.
+            </p>
+          </article>
+          <article class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
+            <span
+              class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg">Niveau
+              2</span>
+            <span class="text-xl">
+              <span class="icon-sparkles"></span>
+            </span>
+            <h3 class="mb-2 text-2xl leading-tight">
+              Cadeau et pâtisserie pour une fête
+            </h3>
+            <p class="text-lg">
+              Deux achats à trouver, un seul chrono: la fête n’attend pas.
+            </p>
+          </article>
+          <article class="carte rounded-3xl border-4 border-[#5A1E4A] bg-white p-7">
+            <span
+              class="mb-4 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-4 py-0.5 text-lg">Niveau
+              3</span>
+            <span class="text-xl">
+              <span class="icon-sparkles"></span>
+            </span>
+            <h3 class="mb-2 text-2xl leading-tight">Un déménagement</h3>
+            <p class="text-lg">
+              Meuble, déco, cuisine, couvert: choisissez bien, le budget est
+              limité.
+            </p>
+          </article>
         </div>
-      </section>
-    </main>
 
-    <footer>
-      <footer
-        class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10"
-      >
-        <nav>
-          <p>Projet étudiant réalisé par Zara Lanthier.</p>
-          <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
-          <p>Non affilié aux titulaires des droits.</p>
-        </nav>
-      </footer>
+        <p
+          class="mt-10 rounded-3xl border-4 border-[#5A1E4A] bg-[#FF8DBA] px-8 py-7 text-center text-2xl leading-tight sm:text-3xl">
+          Serez-vous capable de dénicher les meilleures offres?
+        </p>
+      </div>
+    </section>
+
+    <section id="parcours" class="bg-[#FFE9F2]">
+      <div class="parcours-pin mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-8 py-12">
+        <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">
+          Le parcours du joueur
+        </h2>
+
+        <p class="mb-8 max-w-3xl">
+          Tout part de la ville. De là, rendez-vous dans les magasins de
+          chaque niveau.
+        </p>
+
+        <!-- LA VILLE -->
+        <div class="rounded-3xl bg-[#5A1E4A] px-8 py-5 text-center text-[#FFF6E3]">
+          <strong class="block text-4xl">La ville</strong>
+          <span class="text-lg">
+            Déplacez-vous librement et choisissez vos magasins
+          </span>
+        </div>
+
+        <div class="mx-auto h-8 w-1.5 bg-[#5A1E4A]"></div>
+
+
+        <!-- LES 3 NIVEAUX -->
+        <div class="parcours-cartes grid grid-cols-[repeat(auto-fit,minmax(16rem,1fr))] gap-6">
+
+          <!-- NIVEAU 1 -->
+          <div class="niveau-1 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
+            <h3 class="mb-3 text-2xl leading-tight">Niveau 1 · Tenue</h3>
+            <div>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Pantalon</span>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Chandail</span>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Accessoires</span>
+            </div>
+          </div>
+
+          <!-- NIVEAU 2 -->
+          <div class="niveau-2 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
+            <h3 class="mb-3 text-2xl leading-tight">Niveau 2 · Fête</h3>
+            <div>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Boulangerie</span>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Cadeau</span>
+            </div>
+          </div>
+
+          <!-- NIVEAU 3 -->
+          <div class="niveau-3 rounded-3xl border-4 border-[#5A1E4A] bg-white p-6">
+            <h3 class="mb-3 text-2xl leading-tight">Niveau 3 · Déménagement</h3>
+            <div>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Meuble</span>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Déco</span>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Cuisine</span>
+              <span
+                class="parcours-item m-1 inline-block rounded-full border-2 border-[#5A1E4A] bg-[#FFE9F2] px-5 py-1.5 text-lg font-medium">Couvert</span>
+            </div>
+          </div>
+
+        </div> <!-- FERMETURE DE LA GRILLE -->
+
+        <!-- BARRE DE PROGRESSION SVG -->
+        <div class="mt-10 w-full">
+          <svg class="w-full" viewBox="0 0 900 16" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <!--fond de la barre de progression-->
+            <rect x="0" y="0" width="900" height="16" rx="8" fill="#D9B8CE" />
+            <!--partie colorée de la barre (remplissage)-->
+            <rect id="barre-remplissage" x="0" y="0" width="0" height="16" rx="8" fill="#5A1E4A" />
+          </svg>
+        </div>
+    </section>
+
+
+    <section id="controles" class="bg-[#5A1E4A] pb-10 pt-24 text-[#FFF6E3]">
+      <div class="mx-auto max-w-6xl px-8">
+        <h2 class="mb-3 text-4xl leading-[1.1] sm:text-5xl">Les contrôles</h2>
+        <p class="mb-12 max-w-3xl">
+          Pas besoin d’un long tutoriel: deux gestes suffisent.
+        </p>
+
+        <div class="flex flex-wrap items-end gap-10 sm:gap-20">
+          <div>
+            <div class="grid grid-cols-[repeat(3,5rem)] justify-center gap-2.5">
+              <div></div>
+              <div
+                class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]">
+                W
+              </div>
+              <div></div>
+              <div
+                class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]">
+                A
+              </div>
+              <div
+                class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]">
+                S
+              </div>
+              <div
+                class="flex h-20 w-20 items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-4xl text-[#5A1E4A]">
+                D
+              </div>
+            </div>
+            <p class="mt-5 text-center text-2xl">Se déplacer</p>
+          </div>
+          <div class="w-full sm:w-auto">
+            <div
+              class="flex h-20 w-full items-center justify-center rounded-2xl border-b-8 border-[#FF8DBA] bg-[#FFF6E3] text-3xl text-[#5A1E4A] sm:w-80">
+              Espace
+            </div>
+            <p class="mt-5 text-center text-2xl">Sauter</p>
+          </div>
+        </div>
+
+        <p class="mt-20 border-t-2 border-[#FFE9F2] pt-6 text-lg">
+          À Temps — chaque seconde compte.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+      <nav>
+        <p>Projet étudiant réalisé par Zara Lanthier.</p>
+        <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+        <p>Non affilié aux titulaires des droits.</p>
+      </nav>
     </footer>
-  </body>
+  </footer>
+</body>
+
 </html>
