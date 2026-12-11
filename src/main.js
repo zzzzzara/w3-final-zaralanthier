@@ -10,6 +10,7 @@ import video from "./assets/images/video.mp4";
 import { gsapAnimations } from "./gsap.js";
 
 const accueil = document.querySelector("#accueil");
+const interrupteur = document.querySelector("#theme");
 
 if (accueil) {
   accueil.innerHTML = `
@@ -99,21 +100,18 @@ gsap.fromTo(
   },
 );
 
-
-
-
 gsap.registerPlugin(ScrollTrigger);
 
 // État initial des pastilles
 gsap.set(".parcours-item", {
   opacity: 0,
-  y: 15
+  y: 15,
 });
 
 // CRÉATION DE LA TIMELINE
 let maTL = gsap.timeline({
   defaults: {
-    ease: "none"
+    ease: "none",
   },
 
   scrollTrigger: {
@@ -121,8 +119,8 @@ let maTL = gsap.timeline({
     start: "top top",
     end: "+=1800",
     scrub: 1,
-    pin: ".parcours-pin"
-  }
+    pin: ".parcours-pin",
+  },
 });
 
 // ==========================
@@ -131,16 +129,20 @@ let maTL = gsap.timeline({
 
 maTL.to("#barre-remplissage", {
   attr: { width: 300 },
-  duration: 1
+  duration: 1,
 });
 
-maTL.to(".niveau-1 .parcours-item", {
-  opacity: 1,
-  y: 0,
-  stagger: 0.15,
-  duration: 0.5,
-  ease: "power2.out"
-}, "<");
+maTL.to(
+  ".niveau-1 .parcours-item",
+  {
+    opacity: 1,
+    y: 0,
+    stagger: 0.15,
+    duration: 0.5,
+    ease: "power2.out",
+  },
+  "<",
+);
 
 // ==========================
 // NIVEAU 2
@@ -148,16 +150,20 @@ maTL.to(".niveau-1 .parcours-item", {
 
 maTL.to("#barre-remplissage", {
   attr: { width: 600 },
-  duration: 1
+  duration: 1,
 });
 
-maTL.to(".niveau-2 .parcours-item", {
-  opacity: 1,
-  y: 0,
-  stagger: 0.15,
-  duration: 0.5,
-  ease: "power2.out"
-}, "<");
+maTL.to(
+  ".niveau-2 .parcours-item",
+  {
+    opacity: 1,
+    y: 0,
+    stagger: 0.15,
+    duration: 0.5,
+    ease: "power2.out",
+  },
+  "<",
+);
 
 // ==========================
 // NIVEAU 3
@@ -165,13 +171,32 @@ maTL.to(".niveau-2 .parcours-item", {
 
 maTL.to("#barre-remplissage", {
   attr: { width: 900 },
-  duration: 1
+  duration: 1,
 });
 
-maTL.to(".niveau-3 .parcours-item", {
-  opacity: 1,
-  y: 0,
-  stagger: 0.15,
-  duration: 0.5,
-  ease: "power2.out"
-}, "<");
+maTL.to(
+  ".niveau-3 .parcours-item",
+  {
+    opacity: 1,
+    y: 0,
+    stagger: 0.15,
+    duration: 0.5,
+    ease: "power2.out",
+  },
+  "<",
+);
+
+
+
+if (localStorage.getItem("theme") === "dark") {
+  interrupteur.checked = true;
+}
+
+// Au changement, on sauvegarde
+interrupteur.addEventListener("change", () => {
+  if (interrupteur.checked) {
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.setItem("theme", "synthwave");
+  }
+});
